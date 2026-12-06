@@ -26,6 +26,23 @@ Richard Perloff proposes that social media can intensify appearance comparisons 
 
 An optional passage in the story explains a separate experiment in which women who browsed Facebook reported a worse mood than those who visited an appearance-neutral website (Fardouly et al. 38). The two endings let readers see what happens when Leah puts her phone down or changes what she sees in her feed. These choices ask readers to notice when a moment of scrolling turns into picking apart their own appearance.
 
+<h2>Critical Statement</h2>
+<p>
+Social media reinforces unrealistic beauty standards and encourages
+social comparison, which can negatively influence women's body image,
+self-esteem, and perceptions of themselves. Greater awareness of these
+influences can help women develop healthier relationships with social media.
+</p>
+
+<h2>Project Intent</h2>
+<p>
+The intent of this project is to demonstrate the psychological effects
+of social media through an interactive storytelling experience.
+Using Twine, this project allows users to explore how their choices
+and responses to online content can influence their self-image,
+while encouraging critical thinking and healthier digital habits.
+</p>
+
 ## Works Cited
 
 <style>
