@@ -4,19 +4,23 @@ layout: default
 title: Research Project
 ---
 
-[Home](./) | [Research Project](./researchproject.html)
+[← Back to Home](./)
 
 # Behind the Feed
 
 ### Social Media, Beauty Standards, and Women's Self-Image
 
-**Rachel Pladdys | DIG3171 | Fall 2026**
+*Rachel Pladdys · DIG3171 · Fall 2026*
+
+---
 
 ## Interactive Digital Project
 
 Behind the Feed is an interactive story created using Twine that explores the influence of social media on women's perceptions of their appearance. Follow Leah as she navigates Instagram and make choices that influence her experience.
 
 [**Play Behind the Feed →**](./behind-the-feed.html)
+
+---
 
 ## Abstract
 
