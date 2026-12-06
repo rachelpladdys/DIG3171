@@ -1,8 +1,4 @@
 
----
-layout: default
-title: Research Project
----
 
 [← Back to Home](./)
 
